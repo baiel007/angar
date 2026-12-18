@@ -1,6 +1,6 @@
 import './header.css'
 import logo from '../../assets/logo.svg'
-import phone from '../../assets/phone.svg'
+import phone from '../../assets/Phone.svg'
 import tele from '../../assets/tele.svg'
 import wath from '../../assets/wath.svg'
 import wk from '../../assets/wk.svg'
