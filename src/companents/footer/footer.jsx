@@ -3,7 +3,7 @@ import footer from '../../assets/footer.png'
 import logo from '../../assets/logo.svg'
 import tele from '../../assets/tele.svg'
 import wk from '../../assets/wk.svg'
-import Phone from '../../assets/Phone.svg'
+import Phone from '../../assets/phone.svg'
 import { NavLink } from 'react-router-dom'
 
 function FooterPage() {
