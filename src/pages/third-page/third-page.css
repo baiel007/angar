@@ -1,0 +1,309 @@
+.hero {
+    width: 100%;
+    height: 80vh;
+    background: url(../../assets/natural.svg) no-repeat;
+    background-size: cover;
+    padding: 20px;
+    padding-top: 150px;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.hero-content p {
+    font-size: 29px;
+    color: #ffffff;
+    padding-bottom: 20px;
+}
+
+.hero-content button {
+     background-color: #FFC300;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 17px;
+    color: #73572F;
+    padding-bottom: 20px;
+}
+
+.hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+.hero-top h4 {
+    font-size: 30px;
+    color: #474747;
+    line-height: 44px;
+    padding-bottom: 20px;
+}
+
+.hero-top button {
+    background: #FFC300;
+    font-size: 17px;
+    color: #73572F;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+}
+
+.hero-bottom {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+
+.hero-bottom img {
+    padding-bottom: 30px;
+}
+
+.vegetables {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+
+.vegetables-left h3 {
+    font-size: 54px;
+    color: #474747;
+}
+
+.vegetables-right p {
+    font-size: 18px;
+    color: #474747;
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.secondContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-bottom: 50px;
+    gap: 50px;
+}
+
+.secondContent {
+    border: 1px solid #D9D9D980;
+    padding:  10px 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.secondContainer h2 {
+    font-size: 54px;
+    color: #474747;
+}
+
+.secondContent h3 {
+    font-size: 24px;
+    color: #2B353C;
+    padding-bottom: 90px;
+}
+
+.secondContent p {
+    font-size: 20px;
+    color: #657986;
+}
+
+.secondContentBlue {
+    background-color: #0077FF;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 15px;
+}
+
+.secondContentBlue h3 {
+    font-size: 32px;
+    color: #FFFFFF;
+    padding-bottom: 90px;
+}
+
+.secondContentBlue p {
+    color: #FFFFFF;
+    font-size: 20px;
+}
+
+fifthContent {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   gap: 30px;
+   margin-top: 40px;
+}
+
+.fifth {
+    background-color: #f2f2f2;
+    padding: 20px 30px;
+}
+
+.fifth h1 {
+    font-size: 45px;
+    color: #474747;
+    margin-bottom: 30px;
+}
+
+.fifthBlock {
+    padding: 25px;
+    background-color: #ffffff;
+}
+
+.fifthBlock h2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.fifthBlock h2 img {
+    width: 35px;
+    height: 35px;
+    
+}
+
+.fifthBlock p {
+    font-size: 20px;
+    color: #657986;
+}
+
+.fifthReview img {
+    width: 100%;
+    margin-top: 20px;
+}
+
+@media (max-width:500px) {
+    .hero {
+        width: 100%;
+        height: 100vh;
+        padding-top: 100px;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+        margin-top: 100px;
+    }
+
+    .hero-content p {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content button {
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 13px;
+    }
+
+    .hero-top {
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       padding-top: 30px; 
+    }
+
+    .hero-top h4 {
+        width: 100%;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .hero-top button {
+        width: 100%;
+    }
+
+    .hero-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .hero-bottom img {
+        width: 100%;
+    }
+
+    .vegetables {
+        flex-direction: column;
+    }
+
+    .vegetables-left h3 {
+        font-size: 35px;
+    }
+
+    .vegetables-right p {
+        font-size: 20px;
+    }
+
+    .vegetables-right p  img{
+        width: 15%;
+    }
+
+    .vegetables img {
+        width: 100%;
+        padding: 10px 20px;
+    }
+
+    .secondContainer {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .secondContent h3 {
+        padding: 20px;
+    }
+
+    .secondContentBlue h3 {
+        padding: 20px;
+    }
+
+    .fifth {
+        padding: 25px 15px;
+    }
+
+    .fifth h1 {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .fifthContent {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .fifthBlock {
+        padding: 20px;
+    }
+
+    .fifthBlock h2 {
+        font-size: 20px;
+        gap: 10px;
+    }
+
+    .fifthBlock h2 img {
+        width: 30px;
+    }
+
+    .fifthBlock p {
+        font-size: 14px;
+    }
+
+    .fifthReview img {
+        max-width: 100%;
+    }
+}

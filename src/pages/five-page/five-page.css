@@ -1,0 +1,60 @@
+.five1 {
+    width: 100%;
+    height: 80vh;
+    background: url(../../assets/trak.svg) no-repeat;
+    background-size: cover;
+    padding: 20px;
+    padding-top: 150px;
+}
+
+.five-content h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.five-content p {
+    font-size: 29px;
+    color: #ffffff;
+    padding-bottom: 20px;
+}
+
+.five-content button {
+    background-color: #FFC300;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 17px;
+    color: #73572F;
+}
+
+@media (max-width:500px) {
+    .five1 {
+    width: 100%;
+    height: 100vh;
+    padding-top: 100px;
+    }
+
+    .five-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    }
+
+    .five-content h1 {
+    font-size: 40px;
+    margin-top: 100px;
+    }
+
+    .five-content p {
+    font-size: 30px;
+    margin-bottom: 20px;
+    }
+
+    .five-content button {
+    
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 13px;
+    }
+}
