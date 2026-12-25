@@ -13,16 +13,25 @@ import four from '../../assets/four.png'
 import six from '../../assets/six.png'
 import test from '../../assets/test.png'
 import test1 from '../../assets/test1.png'
+import PopupPage from '../../companents/popup/popup'
+import { useState } from 'react'
 
 function HomePage() {
+
+    const [modal, setModal] = useState(false)
+
     return (
         <div className='home-page'>
+           
+           {
+            modal && <PopupPage close={setModal} />
+           }
             <section className='main'>
                 <div className='page'>
                     <h1>ВОЛГОГРАДСКИЕ<br /> АНГАРЫ</h1>
                     <p>Строительство бескаркасных ангаров под ключ<br />
                         для сельского хозяйства, техники и производства</p>
-                    <button>Подобрать ангар</button>
+                    <button onClick={() => setModal(true)}>Подобрать ангар</button>
                     <div className=' container'>
                         <div className='block1'>
                             <img src={block} alt="" />

@@ -8,6 +8,8 @@ import ThirdPage from './pages/third-page/third-page'
 import FourPage from './pages/four-page/four-page'
 import FivePage from './pages/five-page/five-page'
 import SixPage from './pages/six-page/six-page'
+import Objec from './pages/objec/objec'
+import ContactPage from './pages/contact/contact'
 
 function App() {
 
@@ -23,6 +25,8 @@ function App() {
         <Route path='/four' element={<FourPage />} />
         <Route path='/five' element={<FivePage />} />
         <Route path='/six' element={<SixPage />} />
+        <Route path='/objec' element={<Objec />} />
+        <Route path='/contact' element={<ContactPage />} />
       </Routes>
       <FooterPage />
     </div>

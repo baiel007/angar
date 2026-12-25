@@ -1,0 +1,12 @@
+
+.cardPage{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.Objec h1 {
+    font-size: 54px;
+    padding-top: 150px;
+    color: #2B353C;
+}

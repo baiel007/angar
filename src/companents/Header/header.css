@@ -16,6 +16,36 @@
     justify-content: space-around;
     align-items: center;
     gap: 30px;
+    position: relative;
+}
+
+.detail-header {
+    position: absolute;
+    top: 60px;
+    left: 100px;
+    padding: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link2 {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    padding: 10px;
+}
+
+
+.link2:hover {
+    background-color: rgb(126, 126, 126);
+    color: white;
+}
+
+.service-btn {
+    cursor: pointer;
+    font-size: 20px;
 }
 
 .link {

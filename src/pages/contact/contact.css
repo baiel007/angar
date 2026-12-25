@@ -1,0 +1,97 @@
+.contacty {
+    width: 100%;
+    height: 60vh;
+    background: url('../../assets/contact.svg') no-repeat;
+    padding-top: 150px;
+}
+
+.contacty1 {
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contacty1 h1 {
+    font-size: 54px;
+    color: #FFFFFF;
+}
+
+.contacty1 p {
+    font-size: 16px;
+    color: #FFFFFF;
+    padding: 10px;
+}
+
+.contacty3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding-bottom: 50px;
+    padding-left: 50px;
+}
+
+.contacty3 h3 {
+    font-size: 32px;
+    color: #1E1E1E;
+    padding-bottom: 10px;
+}
+
+.contacty3 p {
+    font-size: 16px;
+    color: #A7A7A7;
+    padding-bottom: 40px;
+}
+
+.input input {
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+.input {
+    display: flex;
+    gap: 20px;
+}
+
+.contacty3 button {
+    background-color: #FFC300;
+    font-size: 17px;
+    color: #73572F;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+@media(max-width:500px) {
+    .contacty {
+        flex-direction: column;
+    }
+
+    .contacty1 {
+        flex-direction: column;
+        padding: 20px;
+        align-items: start;
+    }
+
+    .contacty3 {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .input {
+        flex-direction: column;
+    }
+
+    .contacty3 button {
+        width: 100%;
+    }
+
+    .contacty3 img {
+        width: 100%;
+        padding-top: 30px;
+    }
+}

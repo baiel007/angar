@@ -139,8 +139,7 @@
 
 .fourth {
     width: 100%;
-    padding: 80px 100px;
-    background-color: #D9D9D980;
+    padding: 80px 20px;
 }
 
 .fourthPage {
@@ -149,8 +148,7 @@
 
 .fourthPage h1 {
     font-size: 48px;
-    font-weight: 700;
-    color: #474747;
+    
     margin-bottom: 60px;
     max-width: 650px;
 }
@@ -158,8 +156,7 @@
 .fourthContent {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    column-gap: 100px;
-    row-gap: 70px;
+    
 }
 
 .fourthBox:nth-child(3),
